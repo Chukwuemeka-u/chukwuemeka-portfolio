@@ -243,10 +243,7 @@
         <h1>Hello, I'm Chukwuemeka</h1>
         <button id="helloButton">Say Hello 👋</button>
 
-        <h3>
-            Aspiring Full-Stack Developer |
-            Cloud & DevOps Engineer
-        </h3>
+        <h3 id="typing"></h3>
 
         <p>
             I'm passionate about building modern web
@@ -338,6 +335,19 @@
     document.getElementById("helloButton").addEventListener("click", function() {
         alert("Hello! Thanks for visiting Chukwuemeka's portfolio.");
     });
+        const text = "Aspiring Full-Stack Developer | Cloud & DevOps Engineer";
+
+let index = 0;
+
+function typeText() {
+    if (index < text.length) {
+        document.getElementById("typing").textContent += text.charAt(index);
+        index++;
+        setTimeout(typeText, 70);
+    }
+}
+
+typeText();
 </script>
 </body>
 </html>
