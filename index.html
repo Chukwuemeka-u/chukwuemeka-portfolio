@@ -238,6 +238,19 @@
     background-color: #0ea5e9;
     transform: scale(1.05);
 }
+        body.light-mode {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+body.light-mode header,
+body.light-mode .project-card {
+    background-color: #ffffff;
+}
+
+body.light-mode nav a {
+    color: #0f172a;
+}
     </style>
 </head>
 
@@ -373,20 +386,7 @@ themeToggle.addEventListener("click", function() {
         themeToggle.textContent = "🌙 Dark Mode";
     }
 });
-     body.light-mode {
-    background-color: #f1f5f9;
-    color: #0f172a;
-}
-
-body.light-mode header,
-body.light-mode .project-card {
-    background-color: #ffffff;
-}
-
-body.light-mode nav a {
-    color: #0f172a;
-}
-        
+     
 </script>
 </body>
 </html>
