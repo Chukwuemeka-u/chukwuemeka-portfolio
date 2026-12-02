@@ -348,7 +348,39 @@ body.light-mode nav a {
 .project-card.hidden {
     display: none;
 }
+#contactForm {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
 
+#contactForm input,
+#contactForm textarea {
+    padding: 12px;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#contactForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contactForm button {
+    padding: 12px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
         
     </style>
 </head>
@@ -487,6 +519,21 @@ body.light-mode nav a {
                 Chukwuemekauduma0@gmail.com
             </a>
         </p>
+        <form id="contactForm" action="https://formsubmit.co/Chukwuemekauduma0@gmail.com" method="POST">
+
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label for="email">Your Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="message">Your Message</label>
+    <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+     <input type="hidden" name="_subject" value="New Message from Chukwuemeka's Portfolio">
+    <button type="submit">Send Message</button>
+
+</form>
+        
     </section>
 
     <footer>
