@@ -302,6 +302,25 @@ body.light-mode nav a {
     cursor: pointer;
     z-index: 1000;
 }
+        .skill {
+    margin: 20px 0;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    width: 0;
+    height: 100%;
+    background-color: #38bdf8;
+    border-radius: 10px;
+    transition: width 1.5s ease;
+}
     </style>
 </head>
 
@@ -362,6 +381,33 @@ body.light-mode nav a {
             <li>JavaScript (Learning)</li>
             <li>Python</li>
         </ul>
+        <div class="skill">
+    <p>HTML</p>
+    <div class="skill-bar">
+        <div class="skill-progress" data-width="85%"></div>
+    </div>
+</div>
+
+<div class="skill">
+    <p>CSS</p>
+    <div class="skill-bar">
+        <div class="skill-progress" data-width="75%"></div>
+    </div>
+</div>
+
+<div class="skill">
+    <p>JavaScript</p>
+    <div class="skill-bar">
+        <div class="skill-progress" data-width="40%"></div>
+    </div>
+</div>
+
+<div class="skill">
+    <p>Python</p>
+    <div class="skill-bar">
+        <div class="skill-progress" data-width="30%"></div>
+    </div>
+</div>
 
         <h3>Cloud & DevOps</h3>
 
@@ -475,6 +521,21 @@ backToTop.addEventListener("click", function() {
         behavior: "smooth"
     });
 });
+    const skillObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+            const progressBars = entry.target.querySelectorAll(".skill-progress");
+
+            progressBars.forEach(function(bar) {
+                bar.style.width = bar.getAttribute("data-width");
+            });
+
+            skillObserver.unobserve(entry.target);
+        }
+    });
+});
+
+skillObserver.observe(document.getElementById("skills"));
 </script>
 </body>
 </html>
