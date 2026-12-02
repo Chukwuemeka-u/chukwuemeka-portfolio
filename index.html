@@ -252,6 +252,7 @@
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
+            <button id="themeToggle">🌙 Dark Mode</button>
         </nav>
     </header>
 
@@ -361,6 +362,31 @@ function typeText() {
 }
 
 typeText();
+    const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", function() {
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        themeToggle.textContent = "☀️ Light Mode";
+    } else {
+        themeToggle.textContent = "🌙 Dark Mode";
+    }
+});
+     body.light-mode {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+body.light-mode header,
+body.light-mode .project-card {
+    background-color: #ffffff;
+}
+
+body.light-mode nav a {
+    color: #0f172a;
+}
+        
 </script>
 </body>
 </html>
