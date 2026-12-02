@@ -287,6 +287,21 @@ body.light-mode nav a {
     opacity: 1;
     transform: translateY(0);
 }
+        #backToTop {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1000;
+}
     </style>
 </head>
 
@@ -396,6 +411,8 @@ body.light-mode nav a {
     <footer>
         <p>© 2026 Chukwuemeka. All rights reserved.</p>
     </footer>
+    
+    <button id="backToTop">↑</button>
     <script>
     document.getElementById("helloButton").addEventListener("click", function() {
         alert("Hello! Thanks for visiting Chukwuemeka's portfolio.");
