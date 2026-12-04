@@ -381,6 +381,29 @@ body.light-mode nav a {
     font-weight: bold;
     cursor: pointer;
 }
+        .project-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.project-links a {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.project-links a:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
         
     </style>
 </head>
@@ -497,8 +520,10 @@ body.light-mode nav a {
         <div class="project-card" data-category="frontend">
     <h3>TaskFlow – Task Management App</h3>
     <p>A responsive task management application featuring CRUD operations, task filtering, live statistics and Local Storage persistence.</p>
-    <a href="https://chukwuemeka-u.github.io/taskflow-app/" target="_blank">View Live Project</a>
-    <a href="https://github.com/Chukwuemeka-u/taskflow-app" target="_blank">View Source Code</a>
+    <div class="project-links">
+    <a href="https://chukwuemeka-u.github.io/taskflow-app/" target="_blank" rel="noopener noreferrer">View Live Project</a>
+
+    <a href="https://github.com/Chukwuemeka-u/taskflow-app" target="_blank" rel="noopener noreferrer">View Source Code</a>
 </div>
 
    <div class="project-card" data-category="backend">
